@@ -10,7 +10,7 @@ import scrapy
 class BooksScraperItem(scrapy.Item):
     title = scrapy.Field()
     price = scrapy.Field()
-    availabililty = scrapy.Field()
+    availability = scrapy.Field()
     product_url = scrapy.Field()
     image_url = scrapy.Field()
     category = scrapy.Field()

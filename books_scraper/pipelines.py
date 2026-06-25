@@ -61,7 +61,7 @@ class SQLitePipeline:
             logger.info("SQLitePipeline: database closed.")
             
     def process_item(self, item, spider):
-        dapter = ItemAdapter(item)
+        adapter = ItemAdapter(item)
         self.cursor.execute("""
             INSERT INTO books (title, price, availability, product_url, image_url, category)
             VALUES (?, ?, ?, ?, ?, ?)
