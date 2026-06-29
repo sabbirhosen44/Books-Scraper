@@ -1,82 +1,106 @@
 [
 {
-    "title": "The Grownup",
-    "price": 35.88,
+    "title": "Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",
+    "price": 37.97,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/the-grownup_546/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/7e/cc/7ecc23cfaa84fb015a5333f2a5d97f23.jpg",
-    "category": "Short Stories"
+    "product_url": "https://books.toscrape.com/catalogue/dont-be-a-jerk-and-other-practical-advice-from-dogen-japans-greatest-zen-master_890/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/a7/9c/a79cac7aec3816fb754c1aedd2e82986.jpg",
+    "category": "Religion"
 },
 {
-    "title": "Dark Notes",
-    "price": 19.19,
+    "title": "God: The Most Unpleasant Character in All Fiction",
+    "price": 30.03,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/dark-notes_800/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/1c/88/1c8807c42be085f3b061fe63f62a3c39.jpg",
-    "category": "Erotica"
+    "product_url": "https://books.toscrape.com/catalogue/god-the-most-unpleasant-character-in-all-fiction_697/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/41/d8/41d8915a712c2a56f1c5182c11445551.jpg",
+    "category": "Religion"
 },
 {
-    "title": "Suzie Snowflake: One beautiful flake (a self-esteem story)",
-    "price": 54.81,
+    "title": "You Are What You Love: The Spiritual Power of Habit",
+    "price": 21.87,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/suzie-snowflake-one-beautiful-flake-a-self-esteem-story_568/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/59/13/5913f74507084d0cd47e2b73fd806f9e.jpg",
-    "category": "Novels"
+    "product_url": "https://books.toscrape.com/catalogue/you-are-what-you-love-the-spiritual-power-of-habit_872/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/52/9b/529bf0d806ae2ab02bf23da4326b24c3.jpg",
+    "category": "Religion"
 },
 {
-    "title": "Icing (Aces Hockey #2)",
-    "price": 40.44,
+    "title": "Choosing Our Religion: The Spiritual Lives of America's Nones",
+    "price": 28.42,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/icing-aces-hockey-2_25/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/bf/31/bf31c4b40f6b2622330155fb9113a3bb.jpg",
-    "category": "Sports and Games"
+    "product_url": "https://books.toscrape.com/catalogue/choosing-our-religion-the-spiritual-lives-of-americas-nones_14/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/e9/8a/e98a7adb82052fb13418a43291b8f0d4.jpg",
+    "category": "Religion"
 },
 {
-    "title": "Settling the Score (The Summer Games #1)",
-    "price": 44.91,
+    "title": "A History of God: The 4,000-Year Quest of Judaism, Christianity, and Islam",
+    "price": 27.62,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/settling-the-score-the-summer-games-1_50/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/95/c4/95c41c1765b517d6240bd674a02676b1.jpg",
-    "category": "Sports and Games"
+    "product_url": "https://books.toscrape.com/catalogue/a-history-of-god-the-4000-year-quest-of-judaism-christianity-and-islam_310/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/fd/99/fd996fdccb07aa8759f1388a0dea343a.jpg",
+    "category": "Religion"
 },
 {
-    "title": "Sugar Rush (Offensive Line #2)",
-    "price": 24.42,
+    "title": "Tipping Point for Planet Earth: How Close Are We to the Edge?",
+    "price": 37.55,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/sugar-rush-offensive-line-2_108/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/10/65/106598cd8f3437c26a92cbda0a5a08bb.jpg",
-    "category": "Sports and Games"
-},
-{
-    "title": "Friday Night Lights: A Town, a Team, and a Dream",
-    "price": 51.22,
-    "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/friday-night-lights-a-town-a-team-and-a-dream_158/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/89/e8/89e87f1e98993377949855563aa1f982.jpg",
-    "category": "Sports and Games"
-},
-{
-    "title": "The Book of Basketball: The NBA According to The Sports Guy",
-    "price": 44.84,
-    "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/the-book-of-basketball-the-nba-according-to-the-sports-guy_232/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/73/bb/73bbe0a70806f8a732b9a7a7a343c5ec.jpg",
-    "category": "Sports and Games"
-},
-{
-    "title": "The Origin of Species",
-    "price": 10.01,
-    "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/the-origin-of-species_499/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/d5/45/d54527d34174d5dd7eaeaaffdfcb3c5c.jpg",
+    "product_url": "https://books.toscrape.com/catalogue/tipping-point-for-planet-earth-how-close-are-we-to-the-edge_643/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/8e/cb/8ecbec21e76445ee83229a439e22aeaa.jpg",
     "category": "Science"
 },
 {
-    "title": "The Elegant Universe: Superstrings, Hidden Dimensions, and the Quest for the Ultimate Theory",
-    "price": 13.03,
+    "title": "Quench Your Own Thirst: Business Lessons Learned Over a Beer or Two",
+    "price": 43.14,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/the-elegant-universe-superstrings-hidden-dimensions-and-the-quest-for-the-ultimate-theory_245/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/5e/db/5edba3f8d50df6306bc5aa3f2516bd0c.jpg",
+    "product_url": "https://books.toscrape.com/catalogue/quench-your-own-thirst-business-lessons-learned-over-a-beer-or-two_629/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/fe/1a/fe1afbd5caf79c3c957bfc5cf46f141e.jpg",
+    "category": "Business"
+},
+{
+    "title": "Silence in the Dark (Logan Point #4)",
+    "price": 58.33,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/silence-in-the-dark-logan-point-4_542/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/00/bf/00bf1ae17dde21c66e346dd9c393d6fa.jpg",
+    "category": "Suspense"
+},
+{
+    "title": "Rework",
+    "price": 44.88,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/rework_212/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/12/23/12233a9d0bf8187a988c27c6a54b3d31.jpg",
+    "category": "Business"
+},
+{
+    "title": "Born for This: How to Find the Work You Were Meant to Do",
+    "price": 21.59,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/born-for-this-how-to-find-the-work-you-were-meant-to-do_588/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/9f/e7/9fe7f6432f216b166cb36f16130f20f6.jpg",
+    "category": "Business"
+},
+{
+    "title": "The Third Wave: An Entrepreneur’s Vision of the Future",
+    "price": 12.61,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/the-third-wave-an-entrepreneurs-vision-of-the-future_862/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/0f/76/0f76b00ea914ced1822d8ac3480c485f.jpg",
+    "category": "Business"
+},
+{
+    "title": "The Dirty Little Secrets of Getting Your Dream Job",
+    "price": 33.34,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/e1/1b/e11bea016d0ae1d7e2dd46fb3cb870b7.jpg",
+    "category": "Business"
+},
+{
+    "title": "Seven Brief Lessons on Physics",
+    "price": 30.6,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/seven-brief-lessons-on-physics_219/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/ae/f9/aef933758e39ba5e4327b2152478bb1a.jpg",
     "category": "Science"
 },
 {
@@ -88,19 +112,59 @@
     "category": "Science"
 },
 {
-    "title": "The Most Perfect Thing: Inside (and Outside) a Bird's Egg",
-    "price": 42.96,
+    "title": "The Selfish Gene",
+    "price": 29.45,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/the-most-perfect-thing-inside-and-outside-a-birds-egg_938/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/a3/9e/a39e7c5c9fc61c2ae0f81116aa8cbb0e.jpg",
+    "product_url": "https://books.toscrape.com/catalogue/the-selfish-gene_81/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/d7/63/d763b806d6f0fb6580f16d08e00bdba6.jpg",
     "category": "Science"
 },
 {
-    "title": "The Fabric of the Cosmos: Space, Time, and the Texture of Reality",
-    "price": 55.91,
+    "title": "Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine",
+    "price": 57.36,
     "availability": false,
-    "product_url": "https://books.toscrape.com/catalogue/the-fabric-of-the-cosmos-space-time-and-the-texture-of-reality_572/index.html",
-    "image_url": "https://books.toscrape.com/media/cache/b2/5a/b25a722c3bab8b311454bc251a75334a.jpg",
+    "product_url": "https://books.toscrape.com/catalogue/immunity-how-elie-metchnikoff-changed-the-course-of-modern-medicine_900/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/e1/1e/e11e7e9514a123aee2415a1def85e638.jpg",
     "category": "Science"
+},
+{
+    "title": "Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3)",
+    "price": 28.09,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/avatar-the-last-airbender-smoke-and-shadow-part-3-smoke-and-shadow-3_881/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/9f/25/9f25ffe4229a32d1368b3dfe248c3343.jpg",
+    "category": "Fantasy"
+},
+{
+    "title": "A Feast for Crows (A Song of Ice and Fire #4)",
+    "price": 17.21,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/a-feast-for-crows-a-song-of-ice-and-fire-4_357/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/6f/b7/6fb724034c86041a52b247ae53613413.jpg",
+    "category": "Fantasy"
+},
+{
+    "title": "The Demonists (Demonist #1)",
+    "price": 52.11,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/the-demonists-demonist-1_345/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/be/f8/bef8aac75369fc2211515cd4c76d3518.jpg",
+    "category": "Fantasy"
+},
+{
+    "title": "Demigods & Magicians: Percy and Annabeth Meet the Kanes (Percy Jackson & Kane Chronicles Crossover #1-3)",
+    "price": 37.51,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/demigods-magicians-percy-and-annabeth-meet-the-kanes-percy-jackson-kane-chronicles-crossover-1-3_685/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/b7/d5/b7d558f31dc9803aeb6c76009fdea5bc.jpg",
+    "category": "Fantasy"
+},
+{
+    "title": "Midnight Riot (Peter Grant/ Rivers of London - books #1)",
+    "price": 55.46,
+    "availability": false,
+    "product_url": "https://books.toscrape.com/catalogue/midnight-riot-peter-grant-rivers-of-london-books-1_194/index.html",
+    "image_url": "https://books.toscrape.com/media/cache/cd/65/cd65e4ee648ae23f6cdafb41e4948d6e.jpg",
+    "category": "Fantasy"
 }
 ]
